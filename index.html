@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Gen-Z</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body onload="alert('Selamat Datang di kelas Desain Web Lanjutan')">
+    
+    <header class="navbar">
+        <div class="logo">
+            <img src="g2.png" alt="logo">
+            <span>Gen Z Room</span>
+        </div>
+        <nav class="nav-links" id="navlinks">
+            <a href="#">Home</a>
+            <div class="dropdown">
+                <button class="dropbtn" aria-expanded="false" aria-controls="about-menu">About</button>
+                <div class="dropdown-content" id="about-menu">
+                    <a href="#">Profil</a>
+                    <a href="#">Our Team</a>
+                </div>
+            </div>
+            <a href="#">Community</a>
+            <a href="#">Project</a>
+            <a href="#">Contact</a>
+            <button id="themeToggle" class="theme-toggle" aria-label="Tombol Dark dan Light">🌙</button>
+        </nav>
+        <button class="burger" id="burgerBtn" aria-label="Tombol Menu Mobile"></button>
+    </header>
+    <section class="hero">
+        <div class="hero-image">
+            <img src="https://assets.universitas123.com/images/40678/komponen-penting-membuat-suasana-ruang-kelas-yang-nyaman.jpg">
+        </div>
+        <div class="hero-text">
+            <h2>Be Strong, Be Creative, No Stress</h2>
+            <p>Kelas Desain Web A Kreator muda berbakat</p>
+        </div>
+    </section>
+
+    <section class="grid-gallery">
+        <div class="card">🎹Music</div>
+        <div class="card">🎤Singing</div>
+        <div class="card">⚽️Football</div>
+        <div class="card">💻Coding</div>
+        <div class="card">🎥Film</div>
+        <div class="card">📸Fotography</div>
+    </section>
+
+    <footer>
+        <p>Copyright &copy; DWL3A GenZ Room Generation | Made With</p>
+    </footer>
+
+    <div id="modal" class="modal-backdrop hidden">
+        <div class="modal-content">
+            <h3>Selamat Datang</h3>
+            <button id="tombol-tutup">Tutup</button>
+        </div>
+    </div>
+
+</body>
+<script src="script.js"></script>
+
+</html>

@@ -1,0 +1,238 @@
+/* daftarkan warna dalam variabel */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #1f2937;
+    --navbar-bg: #ffffff;
+    --link-color: darkolivegreen;
+    --link-hover: palevioletred;
+    --dropdown-bg: #ffffff;
+    --hero-color: #333;
+    --footer-bag: #ffff;
+    --card-bag: #ffff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* warna awal body */
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* warna body dark-mode */
+body.dark-mode {
+    --bg-color: #121212;
+    --text-color: #e5e7eb;
+    --navbar-bg: #1f2937;
+    --link-color: #556b2f;
+    --link-hover: #d87093;
+    --dropdown-bg: #1f2937;
+    --hero-color: #fff;
+    --shadow-color: rgba(225, 225, 225, 0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 8%;
+    background-color: palevioletred;
+    box-shadow: 0 2px 8px rgb(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    color: darkolivegreen;
+}
+
+.nav-links a:hover, .nav-links a:active {
+    color: palevioletred;
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    font: inherit;
+    color: slategrey;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.dropdown-content {
+    position: absolute;
+    background-color: #fff;
+    min-width: 180px;
+    box-shadow: 0 5px 15px rgb(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: relative;
+    top: 100%;
+    left:  0;
+    display: flex;
+    flex-direction: column;
+    visibility: hidden;
+}
+
+.dropdown:hover > .dropdown-content {
+    visibility: visible;
+}
+
+.dropdown-content a {
+    padding: 0.75rem 1rem;
+}
+
+/* CSS Responsive Mobile/Phone */
+@media(max-width:768px) {
+    .navbar {
+        padding: 1rem 5%;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        padding: 10px 0;
+        box-shadow: 0 5px 15px rgb(0, 0, 0, 0.1);
+        width: 100%;
+    }
+
+    .nav-links.show {
+        display: flex;
+    } 
+
+    .nav-links > a, .dropdown {
+        padding: 0.5rem 2rem;
+    }
+}
+.hero{
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    padding: 4rem 2rem;
+    gap: 2rem;
+}
+
+.hero-text h2{
+    font-size: 2.2rem;
+    color: var(--hero-color);
+}
+
+.hero p{
+    margin-top: 1rem;
+    color: var(--hero-color);
+}
+
+.hero-image img{
+    border-radius: 20p0x;
+    height: 500px;
+}
+
+.grid-gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    padding: 0 4rem;
+    gap: 1.5rem;
+}
+
+.card{
+    background-color: #f3b3ee;
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #444;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2;
+}
+
+.card:hover{
+    box-shadow: 0 4px 20px rgba(192, 212, 137, 0.1);
+    transform: translateY(-5px);
+}
+
+*{
+    box-sizing: bonder-box;
+    margin: 0;
+    padding: 0;
+}
+footer{
+    text-align: center;
+    padding: 1.5rem;
+    background-color: rgba(100, 146, 146);
+    color: #2b2a2a;
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+
+/* css alert */
+.modal-content{
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+}
+
+.hidden{
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.modal-backdrop{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transition: opacity 0.3 ease;
+}
+#tombol-tutup{
+    padding: 16px 18px;
+    background-color: aquamarine;
+    color: #1e1e1e;
+    border-radius: 12px;
+    cursor: pointer;
+}
